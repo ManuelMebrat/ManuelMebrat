@@ -23,6 +23,6 @@ I've loaded containers in Panama, bought engines in India and negotiated machine
 
 **Languages:** Spanish, English, French and Chinese
 
-[Website](https://manuel-mebrat.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/manuel-mele/)
+[Website](https://manuel-melendez.vercel.app/) · [Español](https://manuel-melendez.vercel.app/es/) · [LinkedIn](https://www.linkedin.com/in/manuel-mele/)
 
 *Del dicho al hecho hay mucho trecho.*
